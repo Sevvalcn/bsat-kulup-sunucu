@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 root root 451 Dec  1 19:33 kulup-2026-12-01.tar.gz
+srv/kulup/
+srv/kulup/index.html
