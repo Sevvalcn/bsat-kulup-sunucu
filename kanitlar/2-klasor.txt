@@ -1,0 +1,2 @@
+drwxrwxr-x 2 sevva kulup 4096 Dec  1 14:10 /srv/kulup
+kulup:x:1001:sevva
