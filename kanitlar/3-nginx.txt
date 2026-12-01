@@ -1,29 +1,6 @@
-nginx version: nginx/1.28.3 (Ubuntu)
 ● nginx.service - A high performance web server and a reverse proxy server
      Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
-     Active: active (running) since Tue 2026-12-01 14:52:11 +03; 5min ago
+     Active: active (running) since Tue 2026-12-01 14:52:11 +03; 21min ago
  Invocation: ccb9da3320174c5f9050397656527b74
        Docs: man:nginx(8)
-    Process: 2423 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
-    Process: 2424 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
-   Main PID: 2463 (nginx)
-      Tasks: 13 (limit: 9299)
-     Memory: 10.6M (peak: 22M)
-        CPU: 72ms
-     CGroup: /system.slice/nginx.service
-             ├─2463 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
-             ├─2465 "nginx: worker process"
-             ├─2466 "nginx: worker process"
-             ├─2467 "nginx: worker process"
-             ├─2468 "nginx: worker process"
-             ├─2469 "nginx: worker process"
-             ├─2470 "nginx: worker process"
-             ├─2471 "nginx: worker process"
-             ├─2472 "nginx: worker process"
-             ├─2473 "nginx: worker process"
-             ├─2474 "nginx: worker process"
-             ├─2475 "nginx: worker process"
-             └─2476 "nginx: worker process"
-
-Dec 01 14:52:11 LAPTOP-75HJOGP8 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
-Dec 01 14:52:11 LAPTOP-75HJOGP8 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+enabled
